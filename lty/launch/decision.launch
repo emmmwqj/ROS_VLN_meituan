@@ -1,0 +1,12 @@
+
+<launch>
+  <!-- <node name="wp_node" pkg="lty" type="wp.py" output="screen" /> -->
+  <node name="decision_node" pkg="lty" type="decision.py" output="screen" />
+  <!-- <node name="lidar2deep_node" pkg="lty" type="lidar2deep.py" output="screen" /> -->
+  <node name="yolo_node" pkg="lty" type="yl.py" output="screen" />
+  <node name="birdeye_node" pkg="lty" type="birdseye.py" output="screen" />
+  <node name="detect_node" pkg="lty" type="lidar_depth_processor_cluster_first.py" output="screen" />
+  <node name="angle_node" pkg="lty" type="angle.py" output="screen" />
+  <node name="arb_node" pkg="lty" type="cmd_vel_arbitrator.py" output="screen" />
+
+</launch>

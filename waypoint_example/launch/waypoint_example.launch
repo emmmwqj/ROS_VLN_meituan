@@ -1,0 +1,21 @@
+<launch>
+
+
+  <!-- Frontier Generator 2D Node -->
+  <node pkg="waypoint_example" type="lidar_to_map.py" name="lidar_to_map" output="screen"/>
+
+  <node pkg="waypoint_example" type="frontier_generator_2d.py" name="frontier_generator_2d" output="screen">
+    <param name="map_resolution" type="double" value="0.5" />
+    <param name="map_size" type="int" value="1000" />
+  </node>
+
+  <!-- Frontier Explorer Node -->
+  <node pkg="waypoint_example" type="frontier_explorer.py" name="frontier_explorer" output="screen">
+    <param name="goal_reached_threshold" type="double" value="0.5" />
+    <param name="exploration_x_min" type="double" value="-50.0" />
+    <param name="exploration_x_max" type="double" value="50.0" />
+    <param name="exploration_y_min" type="double" value="-50.0" />
+    <param name="exploration_y_max" type="double" value="50.0" />
+    <param name="max_empty_count" type="int" value="5" />
+  </node>
+</launch>

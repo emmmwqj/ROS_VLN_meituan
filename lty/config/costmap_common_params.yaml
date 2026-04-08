@@ -1,0 +1,23 @@
+observation_sources: laser
+laser: {sensor_frame: magv/base_link, data_type: LaserScan, topic: /scan/2d, marking: true, clearing: true}
+
+
+
+obstacle_layer:
+  enabled: true
+  combination_method: 1
+  track_unknown_space: true
+  obstacle_range: 6.5
+  raytrace_range: 7.5
+  observation_sources: laser
+
+
+
+robot_base_frame: magv/base_link
+update_frequency: 10.0
+publish_frequency: 10.0
+transform_tolerance: 0.5
+robot_radius: 0.3    #机器人半径
+cost_scaling_factor:  15.0  #障碍物膨胀比例系数，全局路径呈锯齿状时调大
+inflation_radius:     0.4
+

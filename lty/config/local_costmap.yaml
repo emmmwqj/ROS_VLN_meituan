@@ -1,0 +1,21 @@
+local_costmap:
+  global_frame: odom
+  robot_base_frame: magv/base_link
+  update_frequency: 5.0
+  publish_frequency: 5.0
+  rolling_window: true
+  width: 14.0
+  height: 14.0
+  resolution: 0.2
+  static_map: false
+  obstacle_layer:
+    enabled: true
+    max_obstacle_height: 2.5       # 障碍物最大高度
+    obstacle_range: 10.0            # 最大障碍物探测范围
+    raytrace_range: 12.0            # 激光清除障碍物的范围（必须大于 obstacle_range）
+    track_unknown_space: true
+    observation_persistence: 0.0   # 传感器没看到就立即清除
+    observation_sources: scan
+    scan: {sensor_frame: magv/base_link, data_type: LaserScan, topic: /scan/2d, marking: true, clearing: true}
+
+

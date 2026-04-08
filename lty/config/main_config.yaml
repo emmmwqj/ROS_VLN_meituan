@@ -1,0 +1,56 @@
+min_count: 7 # 获得稳定目标的最小检测次数
+max_age: 5.0 # 稳定目标更新过的时间
+
+marker_distance: 1.5 # marker距离机器人的最小距离
+same_marker: 1.0 # 判定是否是同类marker
+min_count_marker: 3 #判定稳定marker的最小计数
+
+max_attempts: 5 # 指令解析的次数
+
+init_step: 5 # 探索点生成的距离
+step_size: 0.5 # 生成候选点的距离
+forward_samples: 3 # 在射线上采样的纵向基准点的个数
+lateral_range: 3.0 # 横向采样的长度
+lateral_samples: 30 # 基准点的横向采样个数
+
+margin: 0.4 # 地图障碍物的安全半径
+margin_marker: 0.4
+obs_value: 5 # 栅格单位障碍物阈值
+
+target_object_threshold: 10.0 # 检测符合目标物体的最远距离
+
+approach_radius: 0.3  # 目标物体采样半径
+approach_max_rings: 10 # 目标物体采样最大环数
+approach_points_per_ring: 30 #目标物体采样圆环采样点个数
+approach_w_dist: 1.0 # 距离权重
+approach_w_dir: 5.0 # 方向权重
+approach_w_obs: 10000.0 # 避障权重
+approach_w_obj: 2.0 # 目标权重
+approach_need_extra_rings: 2 # 固定额外采样的环数
+
+circle_base_radius: 1.0
+circle_radius_step: 0.5
+circle_max_rings: 5
+circle_points_per_ring: 10
+circle_w_dist: 1.0
+circle_w_dir: 5.0
+circle_w_obs: 10000.0
+
+mark_base_radius: 0.2
+mark_num_layers: 4
+mark_radius_step: 0.15
+mark_num_samples_per_layer: 20
+mark_w_dist: 1.0
+mark_w_obs: 10000.0
+
+update_goal_threshold: 1.5
+update_mark_goal_threshold: 0.30
+check_arrival_threshold: 0.31
+
+
+
+
+
+
+
+

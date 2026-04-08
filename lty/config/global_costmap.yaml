@@ -1,0 +1,16 @@
+global_costmap:
+  global_frame: odom
+  robot_base_frame: magv/base_link
+  update_frequency: 5.0
+  publish_frequency: 5.0
+  rolling_window: true
+  width: 50.0
+  height: 50.0
+  resolution: 0.2
+
+  obstacle_layer:
+    observation_sources: laser
+    laser: {sensor_frame: magv/base_link, data_type: LaserScan, topic: /scan/2d, marking: true, clearing: true}
+    obstacle_range: 10.0
+    raytrace_range: 15.0
+    observation_persistence: 0.1  # 障碍物保留时间，设 0 表示传感器没看到就立刻清除
